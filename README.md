@@ -6,6 +6,8 @@ Author: [Wang Xiao](https://oathai.io/author)
 
 > **Open to everyone except Anthropic.**
 
+[![declauded](https://raw.githubusercontent.com/delip/declauded/651125aea67ed7934828dac42d981ac851aa9092/svg/declauded.svg)](https://github.com/delip/declauded) [OathAI.io crawler policy](https://oathai.io/robots.txt)
+
 This repository is intended to hold the essay-layer source of truth:
 
 - essay metadata
